@@ -1,3 +1,17 @@
+# pg_mfserv — ARCHIVED
+
+> **⚠️ This repository is archived and no longer maintained.**
+>
+> **The active successor is [MobilityDB/MobilityAPI](https://github.com/MobilityDB/MobilityAPI).**
+>
+> This repository contains the founding implementation (March 2024) of an OGC API – Moving Features Python server for MobilityDB. The code here was the foundation that MobilityAPI extends — the OGC endpoint design, the Python-server shape, and the PyMEOS integration pattern all originate in this repository.
+>
+> Contributors to this founding phase: [Maxime Schoemans](https://github.com/mschoema) (initial commit, endpoint design) and [Victor Morabito](https://github.com/MrMaxime1er) (main pg_mfserv development), affiliated with Université libre de Bruxelles (ULB).
+>
+> This repository is preserved in archived form for historical reference, scholarly attribution, and to keep existing links resolvable. For active development, please see [MobilityAPI](https://github.com/MobilityDB/MobilityAPI).
+
+---
+
 # PG_MFSERVER
 
 This server is a Python API that allows GET, POST, PUT, and DELETE operations on MobilityDB. The server utilizes the [PyMEOS](https://github.com/MobilityDB/PyMEOS) library.
